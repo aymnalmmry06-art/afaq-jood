@@ -53,6 +53,11 @@ img { display: block; max-width: 100%; }
 .menuToggle { display: none; padding: 8px; border: 1px solid var(--line); border-radius: 50%; }
 .menuToggle span { display: block; width: 17px; height: 1.5px; margin: 4px auto; background: currentColor; }
 .mobileNav { display: none; }
+.backToTop { position: fixed; inset-inline-end: 22px; inset-block-end: 22px; z-index: 70; width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; background: var(--blue-deep); color: #fff; box-shadow: 0 7px 22px rgba(10,30,48,.2); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s ease, transform .2s ease, visibility .2s ease, background .2s ease; }
+.backToTop.isVisible { opacity: 1; visibility: visible; transform: translateY(0); }
+.backToTop:hover { background: var(--blue); }
+.backToTop:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.backToTop svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .hero { padding: 62px 0 58px; }
 .heroGrid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(390px, 1.05fr); gap: clamp(36px, 6vw, 82px); align-items: center; }
@@ -240,27 +245,27 @@ html[data-theme="dark"] .contactDetails a, html[data-theme="dark"] .contactDetai
 }
 @media (max-width: 650px) {
   html { scroll-padding-top: 75px; }
-  .container { width: min(100% - 34px, var(--content)); }
-  .headerInner { min-height: 68px; gap: 10px; }
-  .brand { flex-basis: auto; max-width: 160px; }
-  .brand img { width: 156px; }
-  .headerActions { gap: 6px; }
-  .languageSwitch button { min-width: 31px; padding: 0 7px; }
-  .themeToggle { min-width: 32px; min-height: 32px; }
-  .hero { padding: 31px 0 30px; }
-  .heroGrid { grid-template-columns: 1fr; gap: 25px; }
-  .hero h1 { margin: 14px 0 13px; font-size: clamp(38px, 10vw, 54px); }
+  .container { width: min(100% - 30px, var(--content)); }
+  .headerInner { min-height: 66px; gap: 8px; }
+  .brand { flex: 0 1 148px; max-width: 148px; }
+  .brand img { width: 100%; }
+  .headerActions { flex: 0 0 auto; gap: 5px; }
+  .languageSwitch button { min-width: 30px; min-height: 36px; padding: 0 6px; }
+  .themeToggle, .menuToggle { min-width: 36px; min-height: 36px; }
+  .hero { padding: 29px 0 27px; }
+  .heroGrid { grid-template-columns: 1fr; gap: 21px; }
+  .hero h1 { margin: 14px 0 13px; font-size: clamp(36px, 9.2vw, 48px); }
   .heroLead { font-size: 14px; line-height: 1.8; }
-  .heroActions { margin-top: 19px; }
-  .button { min-height: 44px; padding-inline: 14px; font-size: 12px; }
+  .heroActions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 19px; }
+  .button { min-width: 0; min-height: 44px; gap: 8px; padding-inline: 10px; font-size: 11px; }
   .heroMeta { gap: 10px 16px; margin-top: 21px; font-size: 11px; }
-  .heroMedia { min-height: 290px; }
+  .heroMedia { min-height: 0; aspect-ratio: 1.28; }
   .mediaCaption { right: 17px; bottom: 16px; left: 17px; }
   .introStripInner { grid-template-columns: 1fr; }
   .introFact { min-height: 62px; padding: 12px 2px; }
   .introFact + .introFact { border-inline-start: 0; border-top: 1px solid var(--line); }
   .introFact b { min-width: 58px; font-size: 22px; }
-  .section { padding: 61px 0; }
+  .section { padding: 52px 0; }
   .sectionHead { display: block; margin-bottom: 29px; }
   .sectionHead h2, .requirementsIntro h2, .contactSection h2 { font-size: 31px; }
   .sectionHead p { font-size: 13px; }
@@ -269,7 +274,7 @@ html[data-theme="dark"] .contactDetails a, html[data-theme="dark"] .contactDetai
   .serviceRow h3 { font-size: 15px; }
   .serviceRow p { grid-column: 2; font-size: 12px; }
   .routeGrid { grid-template-columns: 1fr; gap: 12px; }
-  .routeCard { min-height: 218px; padding: 22px; }
+  .routeCard { min-height: 0; gap: 22px; padding: 20px; }
   .routeCity { font-size: 27px; }
   .experienceLayout { grid-template-columns: 1fr; gap: 23px; }
   .experienceNumber { padding-inline-start: 16px; }
@@ -296,11 +301,28 @@ html[data-theme="dark"] .contactDetails a, html[data-theme="dark"] .contactDetai
   .formLink .download { padding-top: 2px; font-size: 11px; }
   .contactSection { padding: 59px 0; }
   .contactLayout { grid-template-columns: 1fr; gap: 23px; }
+  .contactActions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .contactActions .button { min-height: 44px; gap: 6px; padding-inline: 8px; font-size: 11px; }
   .contactDetails { gap: 8px 18px; margin-top: 20px; }
   .contactDetails a, .contactDetails span { font-size: 12px; }
   .footerInner { flex-wrap: wrap; }
   .footerLegal { flex-basis: 100%; order: 3; }
   .footerBrand img { width: 110px; }
+  .backToTop { inset-inline-end: 15px; inset-block-end: 15px; width: 44px; height: 44px; }
+}
+@media (max-width: 380px) {
+  .container { width: min(100% - 26px, var(--content)); }
+  .brand { flex-basis: clamp(104px, 36vw, 132px); max-width: clamp(104px, 36vw, 132px); }
+  .headerActions { gap: 3px; }
+  .languageSwitch { padding: 2px; }
+  .languageSwitch button { min-width: 27px; padding-inline: 5px; font-size: 10px; }
+  .themeToggle, .menuToggle { min-width: 33px; min-height: 33px; }
+  .heroGrid { gap: 18px; }
+  .heroLead { font-size: 13px; }
+  .heroActions .button { gap: 5px; padding-inline: 7px; font-size: 10px; }
+  .cityActions .button { flex: 1 1 calc(50% - 6px); min-width: 0; gap: 6px; padding-inline: 8px; font-size: 10px; }
+  .cityFact { gap: 6px; padding-inline: 5px; }
+  .cityFact span { font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }

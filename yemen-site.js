@@ -4,6 +4,7 @@
   const menuButton = document.querySelector(".menuToggle");
   const mobileNav = document.querySelector(".mobileNav");
   const themeButton = document.querySelector(".themeToggle");
+  const backToTop = document.querySelector(".backToTop");
   const siteDescription = document.querySelector('meta[name="description"]');
   const openGraphTitle = document.querySelector('meta[property="og:title"]');
   const openGraphDescription = document.querySelector('meta[property="og:description"]');
@@ -85,6 +86,18 @@
       mobileNav.classList.remove("open");
       menuButton.setAttribute("aria-expanded", "false");
     }));
+  }
+
+  if (backToTop) {
+    const updateBackToTop = () => {
+      backToTop.classList.toggle("isVisible", window.scrollY > 360);
+    };
+    window.addEventListener("scroll", updateBackToTop, { passive: true });
+    backToTop.addEventListener("click", () => {
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    });
+    updateBackToTop();
   }
 
   let savedLanguage = "ar";
