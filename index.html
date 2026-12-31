@@ -1,124 +1,267 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="AFAQ JOOD — Type Approval coordination for telecom, RF and connected products across selected Middle East and African markets." data-meta-i18n="metaDescription">
-<title>AFAQ JOOD — Type Approval & Regulatory Compliance</title>
-<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://afaqjood.com/"><meta property="og:title" content="AFAQ JOOD — Type Approval & Regulatory Compliance"><meta property="og:description" content="AFAQ JOOD — Type Approval coordination for telecom, RF and connected products across selected Middle East and African markets."><meta property="og:url" content="https://afaqjood.com/"><meta property="og:type" content="website"><meta property="og:image" content="https://afaqjood.com/favicon.png"><meta property="og:image:width" content="512"><meta property="og:image:height" content="512"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://afaqjood.com/favicon.png">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="news.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AFAQ JOOD","url":"https://afaqjood.com/","logo":"https://afaqjood.com/favicon.png","image":"https://afaqjood.com/favicon.png","email":"info@afaqjood.com"}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fa">
+  <meta name="description" content="آفاق جود تنسق إجراءات الموافقة النوعية لأجهزة الاتصالات وتقنية المعلومات في اليمن، مع مساري صنعاء وعدن ومراجعة الملف الفني والنماذج.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <title>آفاق جود | الموافقة النوعية في اليمن</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+  <link rel="canonical" href="https://afaqjood.com/">
+  <meta property="og:title" content="آفاق جود | الموافقة النوعية في اليمن">
+  <meta property="og:description" content="تنسيق الموافقات النوعية لأجهزة الاتصالات وتقنية المعلومات في اليمن — صنعاء وعدن.">
+  <meta property="og:url" content="https://afaqjood.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_YE">
+  <meta property="og:site_name" content="AFAQ JOOD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://afaqjood.com/assets/afaq-jood-full-light.png">
+  <meta name="twitter:image" content="https://afaqjood.com/assets/afaq-jood-full-light.png">
+  <link rel="stylesheet" href="yemen-site.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ProfessionalService","name":"AFAQ JOOD","url":"https://afaqjood.com/","logo":"https://afaqjood.com/assets/afaq-jood-full-light.png","description":"Type Approval coordination for telecom and information technology equipment in Yemen.","serviceType":"Type Approval coordination","email":["info@afaqjood.com","afaqjood20@gmail.com"],"telephone":"+967777773496","address":{"@type":"PostalAddress","addressCountry":"YE","addressLocality":"Aden"},"areaServed":[{"@type":"City","name":"Sana'a"},{"@type":"City","name":"Aden"}],"sameAs":["https://www.linkedin.com/in/afaq-jood-77a0133b2","https://x.com/AfaqJood","https://u.wechat.com/kMm6YXY-Td5LCcZjXJsCZjE?s=3"]}
+  </script>
 </head>
 <body>
-<nav class="siteNav" id="siteNav">
-  <div class="navShell">
-    <a class="brandMark" href="#home" aria-label="AFAQ JOOD home">
-      <img class="brandFullLogo logoLight" src="assets/afaq-jood-full-light.png" alt="AFAQ JOOD">
-      <img class="brandFullLogo logoDark" src="assets/afaq-jood-full-dark.png" alt="AFAQ JOOD">
-    </a>
-    <div class="desktopNav">
-      <a href="#home" data-i18n="home">Home</a>
-      <a href="#about" data-i18n="about">About</a>
-      <a href="#services" data-i18n="services">Type Approval</a>
-      <a href="#products" data-i18n="productsNav">Products</a>
-      <a href="#markets" data-i18n="countries">Markets</a>
-      <a href="#process" data-i18n="process">Process</a>
-      <a href="#resources" data-i18n="resources">Resources</a><a href="news.html" data-news-nav>News</a>
-      <a href="#contact" data-i18n="contact">Contact</a>
-    </div>
-    <div class="navTools">
-      <button class="navIconBtn" id="navSearchBtn" aria-label="Search markets"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 5 5"></path></svg></button>
-      <div class="languageSwitcher"><button class="langBtn active" data-lang="en">EN</button><button class="langBtn" data-lang="ar">العربية</button><button class="langBtn" data-lang="zh">中文</button></div>
-      <button class="modeBtn" id="navModeBtn" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"></path></svg></button>
-      <a class="navQuote" href="#contact" data-i18n="quote">Request an Assessment <span>↗</span></a>
-      <button class="mobileNavBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-  <div class="mobileNav" id="mobileMenu">
-    <a href="#home" data-i18n="home">Home</a><a href="#about" data-i18n="about">About</a><a href="#services" data-i18n="services">Type Approval</a><a href="#markets" data-i18n="countries">Markets</a><a href="#process" data-i18n="process">Process</a><a href="#resources" data-i18n="resources">Resources</a><a href="news.html" data-news-nav>News</a><a href="#contact" data-i18n="contact">Contact</a>
-    <div class="mobileActions"><button class="langBtn active" data-lang="en">EN</button><button class="langBtn" data-lang="ar">العربية</button><button class="langBtn" data-lang="zh">中文</button><button class="modeBtn" id="mobileModeBtn"><svg viewBox="0 0 24 24"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"></path></svg></button><a class="navQuote" href="#contact" data-i18n="quote">Request an Assessment <span>↗</span></a></div>
-  </div>
-</nav>
-
-<header id="home" class="hero">
-  <div class="heroImage"></div><div class="heroOverlay"></div><div class="heroGrid container">
-    <div class="heroCopy">
-      <div class="ey lightEy" data-i18n="heroEy">TYPE APPROVAL · MIDDLE EAST & AFRICA</div>
-      <h1 data-i18n="heroTitle">Regulatory clarity.<br><span>Market access.</span></h1>
-      <p data-i18n="heroText">AFAQ JOOD coordinates Type Approval for telecom, RF, wireless and connected products across selected Middle East and African markets — from route assessment to authority follow-up and approval close-out.</p>
-      <div class="actions"><a class="btn primary" href="#markets" data-i18n="explore">Explore Markets</a><a class="btn ghost" href="#contact" data-i18n="product">Assess My Product</a></div>
-      <div class="heroTrust"><span><i class="checkIcon">✓</i><b data-i18n="trust1">Market-specific route mapping</b></span><span><i class="checkIcon">✓</i><b data-i18n="trust2">Technical file readiness</b></span><span><i class="checkIcon">✓</i><b data-i18n="trust3">Authority coordination</b></span></div>
-    </div>
-    <div class="heroAside">
-      <div class="heroGlass">
-        <div class="heroGlassTop"><span class="statusDot"></span><span data-i18n="heroCardEy">REGULATORY MARKET ACCESS</span></div>
-        <h3 data-i18n="heroCardTitle">One coordinated path from product file to national approval.</h3>
-        <div class="heroMiniGrid"><div><strong>38</strong><span data-i18n="routesStat">market routes</span></div><div><strong>2</strong><span data-i18n="regionsStat">regions</span></div><div><strong>6</strong><span data-i18n="stagesStat">core stages</span></div></div>
-        <a href="#process" class="textLink" data-i18n="seeProcess">See our process <span>→</span></a>
+  <a class="skipLink" href="#main" data-ar="انتقل إلى المحتوى" data-en="Skip to content">انتقل إلى المحتوى</a>
+  <header class="siteHeader">
+    <div class="container headerInner">
+      <a class="brand" href="#home" aria-label="AFAQ JOOD">
+        <img src="assets/afaq-jood-full-light.png" alt="AFAQ JOOD — Type Approval">
+      </a>
+      <nav class="mainNav" aria-label="Main navigation">
+        <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+        <a href="#routes" data-ar="صنعاء وعدن" data-en="Sana’a & Aden">صنعاء وعدن</a>
+        <a href="#requirements" data-ar="المتطلبات" data-en="Requirements">المتطلبات</a>
+        <a href="#process" data-ar="الخطوات" data-en="Process">الخطوات</a>
+        <a href="#samples" data-ar="النماذج" data-en="Documents">النماذج</a>
+        <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+      </nav>
+      <div class="headerActions">
+        <div class="languageSwitch" role="group" aria-label="Choose language">
+          <button type="button" data-lang="ar" aria-pressed="true">عربي</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="themeToggle" type="button" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.3A8.4 8.4 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"></path></svg>
+        </button>
+        <button class="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
       </div>
     </div>
-  </div>
-</header>
+    <nav class="mobileNav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+      <a href="#routes" data-ar="صنعاء وعدن" data-en="Sana’a & Aden">صنعاء وعدن</a>
+      <a href="#requirements" data-ar="المتطلبات" data-en="Requirements">المتطلبات</a>
+      <a href="#process" data-ar="الخطوات" data-en="Process">الخطوات</a>
+      <a href="#samples" data-ar="النماذج" data-en="Documents">النماذج</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+    </nav>
+  </header>
 
-<section id="about" class="section aboutSection"><div class="container aboutGrid">
-  <div class="aboutCopy"><div class="ey" data-i18n="aboutEy">ABOUT AFAQ JOOD</div><h2 data-i18n="aboutTitle">Your regulatory bridge between product engineering and market entry.</h2><p data-i18n="aboutText">AFAQ JOOD is a Type Approval and Regulatory Compliance coordination company based in Yemen. We help international manufacturers, OEMs, ODMs, exporters and technology companies navigate country-specific approval requirements across selected Middle East and African markets.</p><p class="muted" data-i18n="aboutText2">Our role is coordination: product assessment, regulatory route mapping, technical-file readiness, application preparation, authority communication, local partner coordination and certificate close-out.</p></div>
-  <div class="aboutVisual"><div class="imageCard"><img src="https://images.unsplash.com/photo-1750711158632-5273ec9b9b86?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=1400" alt="Wireless router and network switch" loading="lazy"><div class="imageCaption"><span class="iconBadge"><svg viewBox="0 0 24 24"><path d="M4 17V9m4 8V6m4 11V3m4 14v-7m4 7V5"></path></svg></span><div><b data-i18n="visualTitle">Connected technology</b><small data-i18n="visualText">Wireless, telecom and network equipment</small></div></div></div></div>
-</div></section>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container heroGrid">
+        <div class="heroCopy">
+          <div class="eyebrow" data-ar="موافقات نوعية · اليمن" data-en="TYPE APPROVAL · YEMEN">موافقات نوعية · اليمن</div>
+          <h1><span data-ar="خطوة واضحة" data-en="A clearer route">خطوة واضحة</span><br><em data-ar="من الملف إلى الموافقة" data-en="from file to approval">من الملف إلى الموافقة</em></h1>
+          <p class="heroLead" data-ar="ننسق إجراءات الموافقة النوعية لأجهزة الاتصالات وتقنية المعلومات في اليمن، ونساعدك على تجهيز الملف واختيار مسار التقديم المناسب في صنعاء أو عدن." data-en="We coordinate Type Approval for telecom and IT equipment in Yemen, helping prepare the file and identify the appropriate filing route in Sana’a or Aden.">ننسق إجراءات الموافقة النوعية لأجهزة الاتصالات وتقنية المعلومات في اليمن، ونساعدك على تجهيز الملف واختيار مسار التقديم المناسب في صنعاء أو عدن.</p>
+          <div class="heroActions">
+            <a class="button" href="#contact"><span data-ar="ناقش طلبك" data-en="Discuss your request">ناقش طلبك</span><span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#samples"><span data-ar="استعرض النماذج" data-en="View the documents">استعرض النماذج</span><span class="arrow" aria-hidden="true">↓</span></a>
+          </div>
+          <div class="heroMeta">
+            <span data-ar="صنعاء" data-en="Sana’a">صنعاء</span>
+            <span data-ar="عدن" data-en="Aden">عدن</span>
+            <span data-ar="مراجعة الملف الفني" data-en="Technical-file review">مراجعة الملف الفني</span>
+          </div>
+        </div>
+        <figure class="heroMedia">
+          <img src="https://images.unsplash.com/photo-1780805419699-65fb489042c1?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=82&amp;w=1600" alt="Telecommunications infrastructure" data-ar-alt="بنية تحتية للاتصالات" data-en-alt="Telecommunications infrastructure" fetchpriority="high">
+          <figcaption class="mediaCaption">
+            <div><strong data-ar="أجهزة الاتصالات وتقنية المعلومات" data-en="Telecom and information technology equipment">أجهزة الاتصالات وتقنية المعلومات</strong><small data-ar="تنسيق محلي لمساري صنعاء وعدن" data-en="Local coordination for Sana’a and Aden">تنسيق محلي لمساري صنعاء وعدن</small></div>
+            <span class="mediaIndex">01 / YE</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
 
-<section id="services" class="section soft"><div class="container"><div class="sectionHead"><div><div class="ey" data-i18n="servicesEy">TYPE APPROVAL SERVICES</div><h2 data-i18n="servicesTitle">A complete coordination layer around the approval file.</h2><p data-i18n="servicesText">Focused on Type Approval — not a long list of unrelated services. We coordinate the regulatory steps and evidence required for market entry.</p></div><a class="btn primary" href="#contact" data-i18n="start">Start a Type Approval Request</a></div>
-  <div class="serviceGrid">
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"></path><path d="M8 9h8M8 13h5"></path></svg></span><span class="num">01</span><h3 data-i18n="s1">Product & Technology Assessment</h3><p data-i18n="s1p">Identify the product category, wireless functions, technologies, models and likely regulatory route.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 4v16M4 12h16"></path></svg></span><span class="num">02</span><h3 data-i18n="s2">Authority & Route Mapping</h3><p data-i18n="s2p">Map the competent authority, approval category, applicant conditions and country-specific path.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"></path><path d="M9 11h6M9 15h6M9 7h4"></path></svg></span><span class="num">03</span><h3 data-i18n="s3">Technical File Review</h3><p data-i18n="s3p">Coordinate RF, EMC, safety, SAR/RF exposure, datasheets, manuals, labels, DoC and TCF evidence.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M6 3h12v18H6z"></path><path d="M9 8h6M9 12h6M9 16h4"></path></svg></span><span class="num">04</span><h3 data-i18n="s4">Application Preparation</h3><p data-i18n="s4p">Prepare application forms, model information, declarations, authorization letters and supporting documents.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path><circle cx="5" cy="12" r="2"></circle></svg></span><span class="num">05</span><h3 data-i18n="s5">Submission & Authority Follow-up</h3><p data-i18n="s5p">Coordinate filing, clarifications, corrections, status requests and communication with the authority or partner.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12A7 7 0 1 0 5 9c0 5.9 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.2"></circle></svg></span><span class="num">06</span><h3 data-i18n="s6">Local Representative Coordination</h3><p data-i18n="s6p">Coordinate importers, local representatives or applicant arrangements where the route requires them.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.2 17 19 7"></path><circle cx="12" cy="12" r="9"></circle></svg></span><span class="num">07</span><h3 data-i18n="s7">Approval & Certificate Coordination</h3><p data-i18n="s7p">Coordinate final approval records, certificate details, validity information and client delivery.</p></article>
-    <article class="serviceCard"><span class="serviceIcon"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"></path><path d="M7 7l10 10M17 7 7 17"></path></svg></span><span class="num">08</span><h3 data-i18n="s8">Post-Approval Support</h3><p data-i18n="s8p">Support renewals, model changes, variants, label questions and future market submissions where applicable.</p></article>
-  </div>
-</div></section>
+    <div class="introStrip" aria-label="Service overview">
+      <div class="container introStripInner">
+        <div class="introFact"><b>01</b><span data-ar="مسار تقديم صنعاء" data-en="Sana’a filing route">مسار تقديم صنعاء</span></div>
+        <div class="introFact"><b>02</b><span data-ar="مسار تقديم عدن" data-en="Aden filing route">مسار تقديم عدن</span></div>
+        <div class="introFact"><b>03</b><span data-ar="ملف فني مرتب قبل التقديم" data-en="A technical file prepared before filing">ملف فني مرتب قبل التقديم</span></div>
+      </div>
+    </div>
 
-<section class="section visualBand"><div class="container visualGrid"><div class="visualMain"><img src="https://images.unsplash.com/photo-1780805419699-65fb489042c1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=1800" alt="Telecommunications tower" data-alt-i18n="towerAlt" loading="lazy"><div class="visualOverlay"><div class="ey lightEy" data-i18n="visualEy">THE PRODUCTS WE SEE EVERY DAY</div><h2 data-i18n="visualTitle2">From wireless hardware to connected infrastructure.</h2><p data-i18n="visualText2">Routers, gateways, access points, cellular devices, IoT, GPS, Bluetooth, Wi-Fi and other radio-enabled equipment can require market-specific approval.</p></div></div><div class="visualSide"><div class="sideStat"><strong>RF</strong><span data-i18n="rfStat">Radio & wireless evidence</span></div><div class="sideStat"><strong>EMC</strong><span data-i18n="emcStat">Electromagnetic compatibility</span></div><div class="sideStat"><strong>SAFETY</strong><span data-i18n="safetyStat">Safety evidence where applicable</span></div></div></div></section>
+    <section class="section servicesSection" id="services">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <div class="sectionKicker" data-ar="ما الذي ننجزه" data-en="WHAT WE DO">ما الذي ننجزه</div>
+            <h2 data-ar="عمل منظم حول ملف الموافقة." data-en="A considered process around the approval file.">عمل منظم حول ملف الموافقة.</h2>
+            <p data-ar="نبدأ بفهم المنتج والوثائق المتاحة، ثم ننسق خطوات الملف مع مسار التقديم الملائم في اليمن." data-en="We begin with the product and the available documentation, then coordinate the file against the appropriate Yemen filing route.">نبدأ بفهم المنتج والوثائق المتاحة، ثم ننسق خطوات الملف مع مسار التقديم الملائم في اليمن.</p>
+          </div>
+          <div class="sectionAside" data-ar="تركيزنا: أجهزة الاتصالات، المنتجات اللاسلكية، ومعدات تقنية المعلومات." data-en="Our focus: telecom devices, wireless products and information technology equipment.">تركيزنا: أجهزة الاتصالات، المنتجات اللاسلكية، ومعدات تقنية المعلومات.</div>
+        </div>
+        <div class="serviceRows">
+          <article class="serviceRow"><span class="serviceNo">01</span><h3 data-ar="تقييم المنتج والمسار" data-en="Product and route assessment">تقييم المنتج والمسار</h3><p data-ar="تحديد وظائف الاتصال والترددات والطرازات، وفهم المسار الذي يناسب طبيعة الجهاز." data-en="Identify connectivity functions, radio bands and models, then establish the route relevant to the device.">تحديد وظائف الاتصال والترددات والطرازات، وفهم المسار الذي يناسب طبيعة الجهاز.</p></article>
+          <article class="serviceRow"><span class="serviceNo">02</span><h3 data-ar="مراجعة الملف الفني" data-en="Technical-file review">مراجعة الملف الفني</h3><p data-ar="مراجعة المواصفات والتقارير والأدلة الفنية المتاحة، وإبراز النواقص قبل تجهيز الطلب." data-en="Review available specifications, reports and technical evidence, and flag gaps before the application is assembled.">مراجعة المواصفات والتقارير والأدلة الفنية المتاحة، وإبراز النواقص قبل تجهيز الطلب.</p></article>
+          <article class="serviceRow"><span class="serviceNo">03</span><h3 data-ar="تجهيز الطلب" data-en="Application preparation">تجهيز الطلب</h3><p data-ar="تنظيم الاستمارة والمرفقات والتفويضات وربطها بمعلومات المنتج ومقدم الطلب." data-en="Organize the application form, supporting documents and authorizations with the product and applicant details.">تنظيم الاستمارة والمرفقات والتفويضات وربطها بمعلومات المنتج ومقدم الطلب.</p></article>
+          <article class="serviceRow"><span class="serviceNo">04</span><h3 data-ar="التنسيق والمتابعة" data-en="Coordination and follow-up">التنسيق والمتابعة</h3><p data-ar="تنسيق التقديم ومتابعة الاستفسارات والتعديلات حتى استكمال الإجراء وإبلاغ العميل بالمستجدات." data-en="Coordinate filing and follow up on questions or revisions through the completion of the process.">تنسيق التقديم ومتابعة الاستفسارات والتعديلات حتى استكمال الإجراء وإبلاغ العميل بالمستجدات.</p></article>
+        </div>
+      </div>
+    </section>
 
-<section id="products" class="section productsSection"><div class="container"><div class="sectionHead"><div><div class="ey" data-i18n="productsEy">PRODUCT SCOPE</div><h2 data-i18n="productsTitle">Type Approval for connected products.</h2><p data-i18n="productsText">We assess the product technology first, then map the applicable country route and evidence package.</p></div><a class="btn ghost" href="#contact" data-i18n="productsCta">Check my product</a></div><div class="productGrid">
-  <article class="productCard"><div class="productIcon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></div><h3 data-i18n="prod1">Routers & Gateways</h3><p data-i18n="prod1p">Network equipment, gateways and customer-premises devices with wired or wireless connectivity.</p></article>
-  <article class="productCard"><div class="productIcon"><svg viewBox="0 0 24 24"><path d="M5 10a10 10 0 0 1 14 0M8 13a6 6 0 0 1 8 0M11 16a2 2 0 0 1 2 0"></path><circle cx="12" cy="19" r="1"></circle></svg></div><h3 data-i18n="prod2">Wi-Fi & Bluetooth</h3><p data-i18n="prod2p">WLAN, Bluetooth, short-range and other radio-enabled products.</p></article>
-  <article class="productCard"><div class="productIcon"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"></rect><path d="M10 6h4M10 18h4"></path></svg></div><h3 data-i18n="prod3">4G / LTE / 5G</h3><p data-i18n="prod3p">Cellular terminals, CPE, trackers and connected devices using mobile networks.</p></article>
-  <article class="productCard"><div class="productIcon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"></path></svg></div><h3 data-i18n="prod4">IoT & Industrial Wireless</h3><p data-i18n="prod4p">Connected sensors, industrial IoT and wireless control equipment.</p></article>
-  <article class="productCard"><div class="productIcon"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.8 7-12a7 7 0 1 0-14 0c0 6.2 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.2"></circle></svg></div><h3 data-i18n="prod5">GPS & Tracking</h3><p data-i18n="prod5p">Vehicle, asset and personal tracking products with GNSS and cellular functions.</p></article>
-  <article class="productCard"><div class="productIcon"><svg viewBox="0 0 24 24"><path d="M5 8h14v11H5z"></path><path d="M8 8V5h8v3M8 12h8M9 16h6"></path></svg></div><h3 data-i18n="prod6">POS & Smart Devices</h3><p data-i18n="prod6p">POS terminals, smart devices and other connected equipment requiring market approval.</p></article>
-</div></div></section>
+    <section class="section routesSection" id="routes">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <div class="sectionKicker" data-ar="داخل اليمن" data-en="WITHIN YEMEN">داخل اليمن</div>
+            <h2 data-ar="مساران محليان. تفاصيلهما تستحق الانتباه." data-en="Two local routes. Each deserves careful attention.">مساران محليان. تفاصيلهما تستحق الانتباه.</h2>
+            <p data-ar="ننسق مساري الموافقة النوعية في صنعاء وعدن، من تجهيز ملف الطلب إلى متابعة مراحل الإجراء." data-en="We coordinate the Sana’a and Aden Type Approval routes, from preparing the application file through the stages of the process.">ننسق مساري الموافقة النوعية في صنعاء وعدن، من تجهيز ملف الطلب إلى متابعة مراحل الإجراء.</p>
+          </div>
+        </div>
+        <div class="routeGrid">
+          <article class="routeCard">
+            <div><div class="routeTop"><span class="routeNo">ROUTE 01</span><span class="routeNo" data-ar="صنعاء" data-en="SANA’A">صنعاء</span></div><h3 class="routeCity" data-ar="صنعاء" data-en="Sana’a">صنعاء</h3><p data-ar="مسار الموافقة النوعية في صنعاء، مع ملف فني متكامل ومتابعة مراحل الطلب." data-en="The Sana’a Type Approval route, with a complete technical file and follow-up through the application stages.">مسار الموافقة النوعية في صنعاء، مع ملف فني متكامل ومتابعة مراحل الطلب.</p><div class="routeValidity"><strong data-ar="سنتان" data-en="2 years">سنتان</strong><span data-ar="صلاحية الشهادة" data-en="certificate validity">صلاحية الشهادة</span></div></div>
+            <a href="sanaa.html"><span data-ar="افتح صفحة مسار صنعاء" data-en="Open the Sana’a route page">افتح صفحة مسار صنعاء</span><span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="routeCard">
+            <div><div class="routeTop"><span class="routeNo">ROUTE 02</span><span class="routeNo" data-ar="عدن" data-en="ADEN">عدن</span></div><h3 class="routeCity" data-ar="عدن" data-en="Aden">عدن</h3><p data-ar="مسار الموافقة النوعية في عدن، مع ملف فني متكامل ومتابعة مراحل الطلب." data-en="The Aden Type Approval route, with a complete technical file and follow-up through the application stages.">مسار الموافقة النوعية في عدن، مع ملف فني متكامل ومتابعة مراحل الطلب.</p><div class="routeValidity"><strong data-ar="سنتان" data-en="2 years">سنتان</strong><span data-ar="صلاحية الشهادة" data-en="certificate validity">صلاحية الشهادة</span></div></div>
+            <a href="aden.html"><span data-ar="افتح صفحة مسار عدن" data-en="Open the Aden route page">افتح صفحة مسار عدن</span><span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="markets" class="section marketsSection"><div class="container"><div class="sectionHead marketHead"><div><div class="ey" data-i18n="marketsEy">MARKET COVERAGE</div><h2 data-i18n="marketsTitle">Explore the markets. Open the route.</h2><p data-i18n="marketsText">Use the live map to explore our selected Middle East & Africa coverage. Click a market marker for the country route, authority and key approval facts.</p></div><div class="marketCount"><strong id="countryCount">38</strong><span data-i18n="marketRoutes">market routes</span></div></div>
-  <div class="marketMapBox"><div class="mapHeader"><div><b data-i18n="mapTitle">Interactive regulatory coverage map</b><span data-i18n="mapSub">Selected AFAQ JOOD reference markets · OpenStreetMap</span></div><div class="mapLegend"><i></i><span data-i18n="mapLegend">Click a marker to open country information</span></div></div><div id="approvalMap" class="approvalMap"></div></div>
-  <div class="marketDirectory"><div class="directoryTop"><div><b data-i18n="directoryTitle">Selected markets</b><span data-i18n="directorySub">A compact view keeps the page clean. Use More Markets to reveal the full directory.</span></div><div class="countriesToolbar"><button class="filter active" data-region="All" data-i18n="allMarkets">All</button><button class="filter" data-region="Middle East" data-i18n="middleEast">Middle East</button><button class="filter" data-region="Africa" data-i18n="africa">Africa</button><input id="countrySearch" class="search" data-placeholder="searchPlaceholder" placeholder="Search country or authority…"></div></div><div id="countryGrid" class="countryGrid"></div><button id="moreMarketsBtn" class="moreMarketsBtn" type="button"><span data-i18n="moreMarkets">More Markets</span><b>+</b></button></div>
-</div></section>
+    <section class="section experienceSection" id="experience">
+      <div class="container experienceLayout">
+        <div class="experienceNumber"><strong>13,000+</strong><span data-ar="شهادة موافقة نوعية" data-en="Type Approval certificates">شهادة موافقة نوعية</span></div>
+        <div class="experienceCopy"><div class="sectionKicker" data-ar="خبرة في مساري صنعاء وعدن" data-en="EXPERIENCE IN SANA’A AND ADEN">خبرة في مساري صنعاء وعدن</div><h2 data-ar="أكثر من 13 ألف شهادة استخرجناها في صنعاء وعدن." data-en="We have secured more than 13,000 certificates in Sana’a and Aden.">أكثر من 13 ألف شهادة استخرجناها في صنعاء وعدن.</h2><p data-ar="نحن من أسرع الشركات في استخراج الموافقات النوعية في اليمن. ونقدم ضمانات للتأخير غير المبرر تشمل استرداداً أو خصماً من أتعابنا." data-en="We are among the fastest companies in Yemen for obtaining Type Approvals. Our guarantees for unjustified delays include a refund or discount on our professional fees.">نحن من أسرع الشركات في استخراج الموافقات النوعية في اليمن. ونقدم ضمانات للتأخير غير المبرر تشمل استرداداً أو خصماً من أتعابنا.</p></div>
+      </div>
+    </section>
 
-<section id="news" class="section newsSection"><div class="container"><div class="sectionHead"><div><div class="ey" data-news-i18n="ey">REGULATORY INTELLIGENCE</div><h2 data-news-i18n="title">Latest regulatory news</h2><p data-news-i18n="intro">Country-specific regulatory updates, Type Approval developments and market-access notices.</p></div><a class="btn ghost" href="news.html" data-news-i18n="viewAll">View all news</a></div><div id="homeNewsGrid" class="newsGrid"><div class="newsLoading" data-news-i18n="loading">Loading news…</div></div></div></section>
-<section id="process" class="section soft"><div class="container"><div class="sectionHead"><div><div class="ey" data-i18n="processEy">TYPE APPROVAL PROCESS</div><h2 data-i18n="processTitle">A controlled path from product to approval.</h2><p data-i18n="processText">Every project is assessed against the target market, product technology and evidence available before submission.</p></div></div><div class="steps processSteps">
-  <div class="step"><b>01</b><h3 data-i18n="p1">Product Assessment</h3><p data-i18n="p1p">Model, technology, radio functions and target market are reviewed.</p></div><div class="step"><b>02</b><h3 data-i18n="p2">Regulatory Route</h3><p data-i18n="p2p">Authority, approval category and market-specific requirements are mapped.</p></div><div class="step"><b>03</b><h3 data-i18n="p3">Document Review</h3><p data-i18n="p3p">Technical evidence and application documents are checked for readiness.</p></div><div class="step"><b>04</b><h3 data-i18n="p4">Application Coordination</h3><p data-i18n="p4p">The filing package is prepared and coordinated with the applicable route.</p></div><div class="step"><b>05</b><h3 data-i18n="p5">Authority Follow-up</h3><p data-i18n="p5p">Questions, clarifications, corrections and status requests are coordinated.</p></div><div class="step"><b>06</b><h3 data-i18n="p6">Approval Close-out</h3><p data-i18n="p6p">Certificate or approval records are coordinated and the project is closed.</p></div>
-</div></div></section>
+    <section class="section requirementsSection" id="requirements">
+      <div class="container requirementsLayout">
+        <div class="requirementsIntro">
+          <div class="sectionKicker" data-ar="قبل تقديم الطلب" data-en="BEFORE FILING">قبل تقديم الطلب</div>
+          <h2 data-ar="المستندات المطلوبة للطلب." data-en="Documents for the application.">المستندات المطلوبة للطلب.</h2>
+          <p data-ar="جهّز العناصر التالية ضمن ملف الموافقة النوعية، وأرفق الشهادة السابقة عند تقديم طلب تجديد." data-en="Prepare the following items for the Type Approval file, and include the previous certificate when applying for a renewal.">جهّز العناصر التالية ضمن ملف الموافقة النوعية، وأرفق الشهادة السابقة عند تقديم طلب تجديد.</p>
+        </div>
+        <div>
+          <div class="checklist">
+            <article class="checkItem"><span>01</span><div><h3 data-ar="استمارة الموافقة النوعية" data-en="Type Approval application form">استمارة الموافقة النوعية</h3><p data-ar="تُعبأ وتُوقّع وتُختم." data-en="Completed, signed and stamped.">تُعبأ وتُوقّع وتُختم.</p></div></article>
+            <article class="checkItem"><span>02</span><div><h3 data-ar="تقارير الاختبار" data-en="Test reports">تقارير الاختبار</h3><p data-ar="تقارير اختبار الجهاز المرفقة بملف الطلب." data-en="Equipment test reports included in the application file.">تقارير اختبار الجهاز المرفقة بملف الطلب.</p></div></article>
+            <article class="checkItem"><span>03</span><div><h3 data-ar="إقرار المطابقة (DoC)" data-en="Declaration of Conformity (DoC)">إقرار المطابقة (DoC)</h3><p data-ar="إقرار المطابقة الخاص بالمنتج." data-en="The product’s Declaration of Conformity.">إقرار المطابقة الخاص بالمنتج.</p></div></article>
+            <article class="checkItem"><span>04</span><div><h3 data-ar="التفويضات" data-en="Authorizations">التفويضات</h3><p data-ar="مستندات التفويض الخاصة بالطلب." data-en="Authorization documents for the application.">مستندات التفويض الخاصة بالطلب.</p></div></article>
+            <article class="checkItem"><span>05</span><div><h3 data-ar="دليل المستخدم" data-en="User manual">دليل المستخدم</h3><p data-ar="دليل استخدام الجهاز." data-en="The equipment user manual.">دليل استخدام الجهاز.</p></div></article>
+            <article class="checkItem"><span>06</span><div><h3 data-ar="النشرة الفنية (Data Sheet)" data-en="Data sheet">النشرة الفنية (Data Sheet)</h3><p data-ar="النشرة الفنية التي توضح مواصفات المنتج." data-en="The document outlining the product specifications.">النشرة الفنية التي توضح مواصفات المنتج.</p></div></article>
+            <article class="checkItem"><span>07</span><div><h3 data-ar="المخطط التخطيطي (Schematic Diagram)" data-en="Schematic diagram">المخطط التخطيطي (Schematic Diagram)</h3><p data-ar="المخطط التخطيطي للجهاز." data-en="The equipment schematic diagram.">المخطط التخطيطي للجهاز.</p></div></article>
+            <article class="checkItem"><span>08</span><div><h3 data-ar="الصور الداخلية والخارجية" data-en="Internal and external photographs">الصور الداخلية والخارجية</h3><p data-ar="صور واضحة للجهاز من الداخل والخارج." data-en="Clear photographs of the equipment, inside and out.">صور واضحة للجهاز من الداخل والخارج.</p></div></article>
+            <article class="checkItem"><span>09</span><div><h3 data-ar="الشهادة السابقة للتجديد" data-en="Previous certificate for renewals">الشهادة السابقة للتجديد</h3><p data-ar="تُرفق عند تقديم طلب تجديد الشهادة." data-en="Include it when applying to renew a certificate.">تُرفق عند تقديم طلب تجديد الشهادة.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="resources" class="section"><div class="container"><div class="sectionHead"><div><div class="ey" data-i18n="resourcesEy">TECHNICAL FILE</div><h2 data-i18n="resourcesTitle">Build the evidence before the application.</h2><p data-i18n="resourcesText">A strong Type Approval submission starts with a complete, traceable technical file.</p></div></div><div class="resourceGrid">
-  <div class="resourceCard"><span>01</span><h3 data-i18n="r1">Product Information</h3><p data-i18n="r1p">Model numbers, product photos, technical datasheet, block diagram, specifications and intended use.</p></div>
-  <div class="resourceCard"><span>02</span><h3 data-i18n="r2">RF / Radio Evidence</h3><p data-i18n="r2p">Frequency range, output power, bandwidth, modulation and applicable radio test evidence.</p></div>
-  <div class="resourceCard"><span>03</span><h3 data-i18n="r3">EMC Evidence</h3><p data-i18n="r3p">Applicable EMC reports and standards for the product configuration and technologies.</p></div>
-  <div class="resourceCard"><span>04</span><h3 data-i18n="r4">Safety Evidence</h3><p data-i18n="r4p">Safety, LVD, CB or equivalent evidence where the market route requires it.</p></div>
-  <div class="resourceCard"><span>05</span><h3 data-i18n="r5">Declarations & Authorization</h3><p data-i18n="r5p">DoC, authorization letters, applicant information and manufacturer details.</p></div>
-  <div class="resourceCard"><span>06</span><h3 data-i18n="r6">Manual & Labelling</h3><p data-i18n="r6p">User manual, rating label, regulatory marking and local-language requirements where applicable.</p></div>
-  <div class="resourceCard"><span>07</span><h3 data-i18n="r7">Cellular Evidence</h3><p data-i18n="r7p">IMEI, TAC, GSMA evidence and cellular technical information when relevant.</p></div>
-  <div class="resourceCard"><span>08</span><h3 data-i18n="r8">Country-Specific Documents</h3><p data-i18n="r8p">Local forms, importer or representative details, certificates and authority-specific documents.</p></div>
-</div><div class="dataNotice"><b data-i18n="noticeTitle">Important:</b> <span data-i18n="noticeText">Public information is a planning reference. Requirements, samples, testing routes, validity and authority procedures can change by product and filing route and must be reconfirmed before submission.</span></div></div></section>
+    <section class="section processSection" id="process">
+      <div class="container">
+        <div class="sectionHead">
+          <div><div class="sectionKicker" data-ar="مراحل الإجراء" data-en="THE APPROVAL PROCESS">مراحل الإجراء</div><h2 data-ar="من التقديم الإلكتروني إلى الإصدار الرسمي." data-en="From online submission to official issuance.">من التقديم الإلكتروني إلى الإصدار الرسمي.</h2></div>
+          <p data-ar="تسلسل واضح يبيّن مراحل الطلب ومراجعته حتى إصدار الشهادة." data-en="A clear sequence of the application, its reviews and the certificate’s issuance.">تسلسل واضح يبيّن مراحل الطلب ومراجعته حتى إصدار الشهادة.</p>
+        </div>
+        <div class="processTimeline">
+          <article class="processStep"><span class="processNumber">01</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"></rect><path d="M7 8h10M7 12h6M7 16h4"></path></svg></span><div><h3 data-ar="تقديم الطلب عبر المنصة الإلكترونية للوزارة" data-en="Submit the application through the Ministry’s online platform">تقديم الطلب عبر المنصة الإلكترونية للوزارة</h3><p data-ar="إرسال طلب الموافقة النوعية ومرفقاته عبر المنصة." data-en="Submit the Type Approval application and its attachments through the platform.">إرسال طلب الموافقة النوعية ومرفقاته عبر المنصة.</p></div></article>
+          <article class="processStep"><span class="processNumber">02</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5M8 10.5l1.7 1.7 3.5-3.7"></path></svg></span><div><h3 data-ar="دراسة المختص الأول" data-en="First specialist review">دراسة المختص الأول</h3><p data-ar="مراجعة الطلب وإعطاء ملاحظات إن وُجدت." data-en="The application is reviewed and comments are provided if any.">مراجعة الطلب وإعطاء ملاحظات إن وُجدت.</p></div></article>
+          <article class="processStep"><span class="processNumber">03</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5M8 10.5l1.7 1.7 3.5-3.7"></path><path d="M5.8 5.8 4 4"></path></svg></span><div><h3 data-ar="مراجعة مختص آخر" data-en="Review by a second specialist">مراجعة مختص آخر</h3><p data-ar="مراجعة أخرى للطلب وإعطاء ملاحظات إن وُجدت." data-en="A second review of the application, with comments if any.">مراجعة أخرى للطلب وإعطاء ملاحظات إن وُجدت.</p></div></article>
+          <article class="processStep"><span class="processNumber">04</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></span><div><h3 data-ar="دفع الرسوم الحكومية" data-en="Payment of government fees">دفع الرسوم الحكومية</h3><p data-ar="سداد الرسوم الحكومية الخاصة بالطلب." data-en="Pay the government fees for the application.">سداد الرسوم الحكومية الخاصة بالطلب.</p></div></article>
+          <article class="processStep"><span class="processNumber">05</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M7 14h10v7H7zM17 11h.01"></path></svg></span><div><h3 data-ar="طباعة الشهادة" data-en="Certificate printing">طباعة الشهادة</h3><p data-ar="طباعة شهادة الموافقة النوعية." data-en="The Type Approval certificate is printed.">طباعة شهادة الموافقة النوعية.</p></div></article>
+          <article class="processStep"><span class="processNumber">06</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20h14M7 16h10M8 16V7h8v9M6 7h12l-6-4zM10 10v3M14 10v3"></path><path d="m15.5 17.5 1.3 1.3 2.8-3"></path></svg></span><div><h3 data-ar="توقيع وختم الشهادة من الوزير" data-en="The Minister signs and stamps the certificate">توقيع وختم الشهادة من الوزير</h3><p data-ar="توقيع الشهادة وختمها من قبل الوزير." data-en="The certificate is signed and stamped by the Minister.">توقيع الشهادة وختمها من قبل الوزير.</p></div></article>
+          <article class="processStep"><span class="processNumber">07</span><span class="processIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.6-3 8-7 10-4-2-7-5.4-7-10V6z"></path><path d="m8.5 12 2.2 2.2 4.8-5"></path></svg></span><div><h3 data-ar="الإصدار الرسمي" data-en="Official issuance">الإصدار الرسمي</h3><p data-ar="إصدار شهادة الموافقة النوعية رسمياً." data-en="The Type Approval certificate is officially issued.">إصدار شهادة الموافقة النوعية رسمياً.</p></div></article>
+        </div>
+      </div>
+    </section>
 
-<section class="section soft faqSection"><div class="container"><div class="sectionHead"><div><div class="ey" data-i18n="faqEy">FAQ</div><h2 data-i18n="faqTitle">Questions manufacturers ask before filing.</h2></div></div><div class="faqGrid"><details open><summary data-i18n="faq1">Can CE reports be used?</summary><p data-i18n="faq1p">CE-based evidence may support some market routes, but acceptance depends on the product, standards, accreditation, technology and competent authority.</p></details><details><summary data-i18n="faq2">Are local samples always required?</summary><p data-i18n="faq2p">No. Sample requirements are market- and product-dependent. The country page should be checked before preparing shipment.</p></details><details><summary data-i18n="faq3">Do we need a local representative?</summary><p data-i18n="faq3p">Some markets or routes require a local importer, representative or applicant. This is confirmed before filing.</p></details><details><summary data-i18n="faq4">Does AFAQ JOOD guarantee approval?</summary><p data-i18n="faq4p">No. AFAQ JOOD coordinates the regulatory process but cannot guarantee a government authority's decision.</p></details></div></div></section>
+    <section class="section samplesSection" id="samples">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <div class="sectionKicker" data-ar="نماذج الطلب والشهادات" data-en="APPLICATION FORMS AND CERTIFICATES">نماذج الطلب والشهادات</div>
+            <h2 data-ar="المستند المناسب لكل مسار." data-en="The right document for each route.">المستند المناسب لكل مسار.</h2>
+            <p data-ar="استمارات صنعاء وعدن، مع عينة شهادة لكل مسار. افتح ملف PDF الأصلي للتكبير أو التنزيل." data-en="Application forms for Sana’a and Aden, with a certificate example for each route. Open the original PDF to zoom or download.">استمارات صنعاء وعدن، مع عينة شهادة لكل مسار. افتح ملف PDF الأصلي للتكبير أو التنزيل.</p>
+          </div>
+        </div>
+        <div class="certificateGrid">
+          <article class="certificateCard">
+            <a class="certificateImage" href="assets/yemen/aden-type-approval-certificate-sample.pdf" target="_blank" rel="noopener" aria-label="Open Aden certificate PDF" data-ar-label="فتح نموذج شهادة عدن PDF" data-en-label="Open Aden certificate PDF">
+              <img src="assets/yemen/aden-certificate-preview.jpg" alt="Aden Type Approval certificate sample" data-ar-alt="نموذج شهادة الموافقة النوعية لمسار عدن" data-en-alt="Aden Type Approval certificate sample" loading="lazy">
+            </a>
+            <div class="certificateInfo"><div><h3 data-ar="نموذج شهادة عدن" data-en="Aden certificate sample">نموذج شهادة عدن</h3><p data-ar="عينة مرجعية · PDF" data-en="Reference example · PDF">عينة مرجعية · PDF</p></div><a href="assets/yemen/aden-type-approval-certificate-sample.pdf" target="_blank" rel="noopener" data-ar="فتح ↗" data-en="Open ↗">فتح ↗</a></div>
+          </article>
+          <article class="certificateCard">
+            <a class="certificateImage" href="assets/yemen/sanaa-type-approval-certificate-sample.pdf" target="_blank" rel="noopener" aria-label="Open Sana’a certificate PDF" data-ar-label="فتح نموذج شهادة صنعاء PDF" data-en-label="Open Sana’a certificate PDF">
+              <img src="assets/yemen/sanaa-certificate-preview.jpg" alt="Sana’a Type Approval certificate sample" data-ar-alt="نموذج شهادة الموافقة النوعية لمسار صنعاء" data-en-alt="Sana’a Type Approval certificate sample" loading="lazy">
+            </a>
+            <div class="certificateInfo"><div><h3 data-ar="نموذج شهادة صنعاء" data-en="Sana’a certificate sample">نموذج شهادة صنعاء</h3><p data-ar="عينة مرجعية · PDF" data-en="Reference example · PDF">عينة مرجعية · PDF</p></div><a href="assets/yemen/sanaa-type-approval-certificate-sample.pdf" target="_blank" rel="noopener" data-ar="فتح ↗" data-en="Open ↗">فتح ↗</a></div>
+          </article>
+        </div>
+        <div class="applicationForms">
+          <div class="applicationIntro"><div class="sectionKicker" data-ar="استمارات التقديم" data-en="APPLICATION FORMS">استمارات التقديم</div><h3 data-ar="اختر نموذج المدينة." data-en="Choose the city form.">اختر نموذج المدينة.</h3><p data-ar="استمارة مستقلة لمسار صنعاء وأخرى لمسار عدن." data-en="A separate application form is provided for Sana’a and Aden.">استمارة مستقلة لمسار صنعاء وأخرى لمسار عدن.</p></div>
+          <div class="formList">
+            <a class="formLink" href="assets/yemen/sanaa-application-form.pdf" target="_blank" rel="noopener">
+              <span><strong data-ar="استمارة الموافقة النوعية — صنعاء" data-en="Type Approval application — Sana’a">استمارة الموافقة النوعية — صنعاء</strong><small>PDF · <span data-ar="صفحتان" data-en="2 pages">صفحتان</span></small></span><span class="download" aria-hidden="true">↗</span>
+            </a>
+            <a class="formLink" href="assets/yemen/aden-application-form.pdf" target="_blank" rel="noopener">
+              <span><strong data-ar="استمارة الموافقة النوعية — عدن" data-en="Type Approval application — Aden">استمارة الموافقة النوعية — عدن</strong><small>PDF · <span data-ar="صفحتان" data-en="2 pages">صفحتان</span></small></span><span class="download" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <p class="sampleDisclaimer" data-ar="العينات للاستدلال فقط؛ قد تتضمن بيانات خاصة بمنتجات أو جهات محددة. تختلف بيانات كل شهادة وفق الطلب والجهة المصدرة." data-en="These examples are for reference only and may contain product- or applicant-specific details. Certificate information varies by application and issuing authority.">العينات للاستدلال فقط؛ قد تتضمن بيانات خاصة بمنتجات أو جهات محددة. تختلف بيانات كل شهادة وفق الطلب والجهة المصدرة.</p>
+      </div>
+    </section>
 
-<section id="contact" class="section contactSection"><div class="container"><div class="contactBox"><div><div class="ey lightEy" data-i18n="contactEy">START A TYPE APPROVAL PROJECT</div><h2 data-i18n="contactTitle">Tell us what you want to approve — and where.</h2><p data-i18n="contactText">Send the model, datasheet, target country and available RF/EMC/safety reports. We will review the likely Type Approval route and documentation needs.</p></div><div class="contactActions"><a class="btn primary" href="mailto:info@afaqjood.com?subject=Type%20Approval%20Inquiry%20-%20AFAQ%20JOOD" data-i18n="emailUs">Email AFAQ JOOD</a><a class="btn secondary" href="https://wa.me/967777773496?text=Hello%20AFAQ%20JOOD%2C%20I%20would%20like%20to%20discuss%20a%20Type%20Approval%20requirement." target="_blank" rel="noopener" data-i18n="whatsappUs">Open WhatsApp</a></div></div>
-<div class="contactChannels" aria-label="AFAQ JOOD contact channels" data-aria-i18n="contactChannelsAria"><a class="contactChannel" href="mailto:info@afaqjood.com"><span class="channelIcon"><svg viewBox="0 0 24 24"><path d="M3 5.5h18v13H3z"></path><path d="m4 7 8 6 8-6"></path></svg></span><span><b data-i18n="emailLabel">Email</b><small>info@afaqjood.com</small></span></a><a class="contactChannel" href="https://wa.me/967777773496?text=Hello%20AFAQ%20JOOD%2C%20I%20would%20like%20to%20discuss%20a%20Type%20Approval%20requirement." target="_blank" rel="noopener"><span class="channelIcon whatsappIcon"><svg viewBox="0 0 24 24"><path d="M20.5 11.5a8.2 8.2 0 0 1-12.1 7.2L3.5 20l1.4-4.6A8.2 8.2 0 1 1 20.5 11.5Z"></path><path d="M8.5 8.3c.3-.4.6-.4.9-.4l.7 1.7c.1.3 0 .5-.2.7l-.5.5c.6 1.2 1.5 2 2.7 2.6l.5-.5c.2-.2.4-.3.7-.2l1.7.7c0 .4-.1.8-.4 1.1-.4.4-1 .6-1.6.5-2.5-.6-4.6-2.7-5.2-5.2-.1-.6.1-1.2.7-1.6Z"></path></svg></span><span><b data-i18n="whatsappLabel">WhatsApp</b><small data-i18n="whatsappText">Direct project inquiries</small></span></a><a class="contactChannel" href="https://www.linkedin.com/in/afaq-jood-77a0133b2" target="_blank" rel="noopener"><span class="channelIcon linkedinIcon"><svg viewBox="0 0 24 24"><path d="M5 8.2V19H2.2V8.2H5ZM3.6 3A1.6 1.6 0 1 1 3.6 6.2 1.6 1.6 0 0 1 3.6 3ZM8.1 8.2h2.7v1.5h.1c.4-.8 1.4-1.8 3-1.8 3.2 0 3.8 2.1 3.8 4.9V19H15v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V19H8.1V8.2Z"></path></svg></span><span><b data-i18n="linkedinLabel">LinkedIn</b><small data-i18n="linkedinText">AFAQ JOOD company profile</small></span></a><div class="contactChannel static"><span class="channelIcon locationIcon"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12A7 7 0 1 0 5 9c0 5.9 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.2"></circle></svg></span><span><b data-i18n="locationLabel">Office</b><small data-i18n="officeLocation">Aden, Yemen · Middle East & Africa</small></span></div></div></div></section>
+    <section class="contactSection" id="contact">
+      <div class="container contactLayout">
+        <div>
+          <div class="sectionKicker" data-ar="تواصل مباشر" data-en="DIRECT CONTACT">تواصل مباشر</div>
+          <h2 data-ar="لنتحدث عن جهازك ومسار تقديمه." data-en="Let’s discuss your device and its filing route.">لنتحدث عن جهازك ومسار تقديمه.</h2>
+          <p data-ar="أرسل اسم الطراز ونشرة المنتج والوثائق المتوفرة؛ وسنبدأ بمراجعة أولية للملف ومسار صنعاء أو عدن." data-en="Send the model, product datasheet and available documents. We’ll begin with an initial review of the file and the Sana’a or Aden route.">أرسل اسم الطراز ونشرة المنتج والوثائق المتوفرة؛ وسنبدأ بمراجعة أولية للملف ومسار صنعاء أو عدن.</p>
+          <div class="contactDetails">
+            <a href="mailto:info@afaqjood.com">info@afaqjood.com</a>
+            <a href="mailto:afaqjood20@gmail.com">afaqjood20@gmail.com</a>
+            <a href="tel:+967777773496" dir="ltr">+967 777 773 496</a>
+            <span data-ar="اليمن · صنعاء وعدن" data-en="Yemen · Sana’a and Aden">اليمن · صنعاء وعدن</span>
+          </div>
+        </div>
+        <div class="contactActions">
+          <a class="button" href="mailto:info@afaqjood.com?subject=Yemen%20Type%20Approval%20Request"><span data-ar="راسلنا بالبريد" data-en="Email AFAQ JOOD">راسلنا بالبريد</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://wa.me/967777773496" target="_blank" rel="noopener noreferrer"><span data-ar="تواصل عبر واتساب" data-en="Message on WhatsApp">تواصل عبر واتساب</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer class="footer"><div class="container footerGrid"><div class="footerBrand"><img class="footerLogo" src="assets/afaq-jood-full-dark.png" alt="AFAQ JOOD"><p data-i18n="footerDesc">Type Approval coordination for telecom, RF and connected products across selected Middle East & African markets.</p><div class="footerSocial"><a href="mailto:info@afaqjood.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5.5h18v13H3z"></path><path d="m4 7 8 6 8-6"></path></svg></a><a href="https://wa.me/967777773496?text=Hello%20AFAQ%20JOOD" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M20.5 11.5a8.2 8.2 0 0 1-12.1 7.2L3.5 20l1.4-4.6A8.2 8.2 0 1 1 20.5 11.5Z"></path><path d="M8.5 8.3c.3-.4.6-.4.9-.4l.7 1.7c.1.3 0 .5-.2.7l-.5.5c.6 1.2 1.5 2 2.7 2.6l.5-.5c.2-.2.4-.3.7-.2l1.7.7c0 .4-.1.8-.4 1.1-.4.4-1 .6-1.6.5-2.5-.6-4.6-2.7-5.2-5.2-.1-.6.1-1.2.7-1.6Z"></path></svg></a><a href="https://www.linkedin.com/in/afaq-jood-77a0133b2" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 8.2V19H2.2V8.2H5ZM3.6 3A1.6 1.6 0 1 1 3.6 6.2 1.6 1.6 0 0 1 3.6 3ZM8.1 8.2h2.7v1.5h.1c.4-.8 1.4-1.8 3-1.8 3.2 0 3.8 2.1 3.8 4.9V19H15v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V19H8.1V8.2Z"></path></svg></a></div></div><div><h3 data-i18n="footerMarkets">Markets</h3><a href="#markets" data-i18n="directoryLink">Country Directory</a><a href="country.html?country=United%20Arab%20Emirates" data-i18n="footerUAE">UAE</a><a href="country.html?country=Saudi%20Arabia" data-i18n="footerSaudi">Saudi Arabia</a><a href="country.html?country=Qatar" data-i18n="footerQatar">Qatar</a><a href="country.html?country=Egypt" data-i18n="footerEgypt">Egypt</a></div><div><h3 data-i18n="footerServices">Type Approval</h3><a href="#services" data-i18n="footerProductAssessment">Product Assessment</a><a href="#services" data-i18n="footerTechnicalReview">Technical File Review</a><a href="#process" data-i18n="footerApplicationCoordination">Application Coordination</a><a href="#process" data-i18n="footerAuthorityFollowup">Authority Follow-up</a><a href="#resources" data-i18n="footerDocumentationGuide">Documentation Guide</a></div><div><h3 data-i18n="footerContact">Contact</h3><a href="mailto:info@afaqjood.com" data-i18n="footerEmail">info@afaqjood.com</a><a href="https://wa.me/967777773496?text=Hello%20AFAQ%20JOOD" target="_blank" rel="noopener" data-i18n="footerWhatsApp">WhatsApp</a><a href="https://www.linkedin.com/in/afaq-jood-77a0133b2" target="_blank" rel="noopener" data-i18n="footerLinkedIn">LinkedIn</a><span data-i18n="footerAden">Aden, Yemen</span><span data-i18n="footerRegion">Middle East & Africa</span><a href="#contact" data-i18n="requestLink">Request a Type Approval Review</a></div></div><div class="container footerBottom"><span data-i18n="copyright">© 2026 AFAQ JOOD. All rights reserved.</span><span data-i18n="footerNote">Regulatory information is subject to current authority confirmation.</span></div></footer>
-
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="data.js"></script>
-<script src="app.js"></script><script src="news.js"></script>
-</body></html>
+  <footer class="siteFooter">
+    <div class="container footerInner">
+      <div class="footerBrand"><img src="assets/afaq-jood-full-light.png" alt="AFAQ JOOD"><span data-ar="الموافقة النوعية · اليمن" data-en="Type Approval · Yemen">الموافقة النوعية · اليمن</span></div>
+      <span class="footerLegal" data-ar="صنعاء · عدن · اليمن" data-en="Sana’a · Aden · Yemen">صنعاء · عدن · اليمن</span>
+      <div class="footerSocial">
+        <a href="https://wa.me/967777773496" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.35 9.35 0 0 0-8 14.2L2.7 21.3l4.7-1.2A9.35 9.35 0 1 0 12 2.5Zm0 16.9a7.5 7.5 0 0 1-3.8-1l-.3-.2-2.8.7.7-2.7-.2-.3A7.45 7.45 0 1 1 12 19.4Zm4.1-5.6c-.2-.1-1.3-.7-1.5-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.2-1.5-.1-.2 0-.3.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5l-.7-1.6c-.2-.4-.4-.3-.5-.3h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8.6.2 1 .4 1.4.5.6.2 1.1.1 1.5.1.5-.1 1.3-.5 1.4-1 .2-.5.2-.9.1-1 0-.1-.2-.2-.4-.3Z"></path></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/afaq-jood-77a0133b2" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18H5.7V9.5h2.6ZM7 8.3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3ZM18 18h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1-1.6 2.1V18H9.8V9.5h2.5v1.2h.1a2.8 2.8 0 0 1 2.5-1.4c2.7 0 3.2 1.8 3.2 4.1Z"></path></svg>
+        </a>
+        <a href="https://u.wechat.com/kMm6YXY-Td5LCcZjXJsCZjE?s=3" target="_blank" rel="noopener noreferrer" aria-label="WeChat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.1 3.2c-4.8 0-8.7 3-8.7 6.8 0 2 1.1 3.8 3 5l-.8 2.4 2.9-1.4c.9.2 1.9.4 2.9.4.2 0 .4 0 .6-.1-.2-.6-.3-1.2-.3-1.9 0-3.5 3.2-6.3 7.1-6.3.3 0 .6 0 .9.1-.8-2.9-3.9-5-7.6-5Z"></path><path d="M16.7 10c-3.2 0-5.8 2.2-5.8 4.9s2.6 4.9 5.8 4.9c.7 0 1.3-.1 1.9-.3l2.5 1.2-.7-2c1.3-.9 2.1-2.2 2.1-3.8 0-2.7-2.6-4.9-5.8-4.9Z"></path><circle cx="9" cy="9.8" r=".8"></circle><circle cx="14" cy="9.8" r=".8"></circle><circle cx="14.7" cy="14.8" r=".65"></circle><circle cx="18.4" cy="14.8" r=".65"></circle></svg>
+        </a>
+        <a href="https://x.com/AfaqJood" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.4l-5-7.7L5.1 22H2l7.3-8.4L1.7 2h6.5l4.5 7.1zM17.8 19.8h1.8L7.2 4H5.3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="yemen-site.js"></script>
+</body>
+</html>

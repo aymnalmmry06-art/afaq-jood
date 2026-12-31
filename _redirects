@@ -1,5 +1,11 @@
-/news/* /news-article.html?slug=:splat 200
-/type-approval/yemen-aden /type-approval/yemen 301
-/type-approval/yemen-sanaa /type-approval/yemen 301
-/type-approval/* /country.html 200
+/type-approval/yemen /#routes 301
+/type-approval/yemen-aden /aden.html 301
+/type-approval/yemen-sanaa /sanaa.html 301
+/type-approval/* /#routes 301
+/country.html /#routes 301
+/news /#home 301
+/news.html /#home 301
+/news-article.html /#home 301
+/news/* /#home 301
+/news-sitemap.xml /sitemap.xml 301
 /api/news-admin /.netlify/functions/news-admin 200

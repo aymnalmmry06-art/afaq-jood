@@ -2,14 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://afaqjood.com/</loc>
-    <image:image><image:loc>https://afaqjood.com/favicon.png</image:loc></image:image>
+    <image:image><image:loc>https://afaqjood.com/assets/afaq-jood-full-light.png</image:loc></image:image>
+    <image:image><image:loc>https://afaqjood.com/assets/yemen/aden-certificate-preview.jpg</image:loc></image:image>
+    <image:image><image:loc>https://afaqjood.com/assets/yemen/sanaa-certificate-preview.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://afaqjood.com/news.html</loc>
-    <image:image><image:loc>https://afaqjood.com/favicon.png</image:loc></image:image>
+    <loc>https://afaqjood.com/sanaa.html</loc>
+    <image:image><image:loc>https://afaqjood.com/assets/yemen/sanaa-certificate-preview.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://afaqjood.com/type-approval/egypt</loc>
-    <image:image><image:loc>https://afaqjood.com/favicon.png</image:loc></image:image>
+    <loc>https://afaqjood.com/aden.html</loc>
+    <image:image><image:loc>https://afaqjood.com/assets/yemen/aden-certificate-preview.jpg</image:loc></image:image>
   </url>
 </urlset>

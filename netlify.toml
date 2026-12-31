@@ -4,13 +4,33 @@
 
 [[redirects]]
   from = "/news/*"
-  to = "/news-article.html?slug=:splat"
-  status = 200
+  to = "/#home"
+  status = 301
 
 [[redirects]]
-  from = "/news-sitemap.xml"
-  to = "/.netlify/functions/news-sitemap"
-  status = 200
+  from = "/news.html"
+  to = "/#home"
+  status = 301
+
+[[redirects]]
+  from = "/country.html"
+  to = "/#routes"
+  status = 301
+
+[[redirects]]
+  from = "/type-approval/yemen-sanaa"
+  to = "/sanaa.html"
+  status = 301
+
+[[redirects]]
+  from = "/type-approval/yemen-aden"
+  to = "/aden.html"
+  status = 301
+
+[[redirects]]
+  from = "/type-approval/*"
+  to = "/#routes"
+  status = 301
 
 [[redirects]]
   from = "/api/news-admin"
